@@ -1,0 +1,6 @@
+﻿pandas>=2.1
+numpy>=1.26
+duckdb>=0.10
+matplotlib>=3.8
+jupyterlab>=4.0
+ruff>=0.4
